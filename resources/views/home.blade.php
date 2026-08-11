@@ -7,9 +7,9 @@
 
     <h1>Movie Library</h1>
 
-    <p><strong>Name:</strong> Your Name</p>
+    <p><strong>Name:</strong> Joana Refulle</p>
     <p><strong>Course:</strong> IPT 301</p>
-    <p><strong>Section:</strong> Your Section</p>
+    <p><strong>Section:</strong> Section 2</p>
 
     <p>
         Welcome to my Movie Library application. This page serves as

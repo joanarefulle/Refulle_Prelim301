@@ -7,9 +7,9 @@
 
     <h1>Movies</h1>
 
-    <p><strong>Name:</strong> Your Name</p>
+    <p><strong>Name:</strong> Joana Refulle</p>
     <p><strong>Course:</strong> IPT 301</p>
-    <p><strong>Section:</strong> Your Section</p>
+    <p><strong>Section:</strong> Section 2</p>
 
     <p>
         This page contains information about movies in the Movie Library.

@@ -7,9 +7,9 @@
 
     <h1>Movie Reviews</h1>
 
-    <p><strong>Name:</strong> Your Name</p>
+    <p><strong>Name:</strong> Joana Refulle</p>
     <p><strong>Course:</strong> IPT 301</p>
-    <p><strong>Section:</strong> Your Section</p>
+    <p><strong>Section:</strong> Section 2</p>
 
     <p>
         This page contains movie reviews and demonstrates another
